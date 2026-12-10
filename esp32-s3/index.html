@@ -389,6 +389,11 @@ void loop() {
           <p>Make the board a Home Assistant device in a couple of minutes: install the ESPHome configuration (version 1.1.1) straight from your browser, and battery, USB power, the BOOT button and the RGB LED show up as entities while the OLED keeps showing the clock &mdash; plus indoor temperature and humidity if you plug in a Qwiic SHT4x sensor (not included).</p>
           <a class="btn-sm" href="esphome/">Set it up&nbsp;&rarr;</a>
         </div>
+        <div class="card" style="margin-top:14px">
+          <h3>CircuitPython</h3>
+          <p>Crescent City is an official CircuitPython board from CircuitPython&nbsp;11. Install the UF2 bootloader once from your browser, then drag CircuitPython onto the board like a USB drive and edit <code>code.py</code> in any text editor. The OLED works as the built&#8209;in display.</p>
+          <a class="btn-sm" href="circuitpython/">Install it&nbsp;&rarr;</a>
+        </div>
       </div>
     </section>
 
@@ -420,7 +425,7 @@ void loop() {
             </details>
             <details>
               <summary>Can I use something other than Arduino?</summary>
-              <p>Yes. It&rsquo;s a standard ESP32&#8209;S3 (8&nbsp;MB flash, no PSRAM), so ESP&#8209;IDF, MicroPython and CircuitPython should work with their generic ESP32&#8209;S3 builds &mdash; we haven&rsquo;t tested them yet. We test with Arduino and <a href="esphome/">ESPHome</a>; use the <a href="docs/pinout.pdf">pinout</a> for the display, LED and button pins.</p>
+              <p>Yes. It&rsquo;s a standard ESP32&#8209;S3 (8&nbsp;MB flash, no PSRAM), so <a href="circuitpython/">CircuitPython</a> supports it officially from version&nbsp;11, and ESP&#8209;IDF and MicroPython should work with their generic ESP32&#8209;S3 builds (not tested yet). We test with Arduino, <a href="esphome/">ESPHome</a> and CircuitPython; use the <a href="docs/pinout.pdf">pinout</a> for the display, LED and button pins.</p>
             </details>
           </div>
         </div>
