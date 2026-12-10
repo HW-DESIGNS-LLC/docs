@@ -102,7 +102,7 @@
         <h2>The two files you need</h2>
         <p class="section-intro">Both are official builds from Adafruit. Use the newest version of each.</p>
         <table class="dl-table files">
-          <tr><td>UF2 bootloader</td><td><code>tinyuf2-hwdesigns_crescent_city-&lt;version&gt;-combined.bin</code> &mdash; from the <a href="https://github.com/adafruit/tinyuf2/releases" target="_blank" rel="noopener">TinyUF2 releases&nbsp;&#8599;</a> page. You install it once.</td></tr>
+          <tr><td>UF2 bootloader</td><td><code>tinyuf2-hwdesigns_crescent_city-&lt;version&gt;-combined.bin</code> &mdash; you install it once. From the next TinyUF2 release (after 0.36.0) it will be listed at the bottom of the <a href="https://circuitpython.org/board/hwdesigns_crescent_city/" target="_blank" rel="noopener">circuitpython.org board page&nbsp;&#8599;</a> and on the <a href="https://github.com/adafruit/tinyuf2/releases" target="_blank" rel="noopener">TinyUF2 releases&nbsp;&#8599;</a> page. Until then, download it from the <a href="https://github.com/adafruit/tinyuf2/actions/runs/47375971284/artifacts/15862378074" target="_blank" rel="noopener">TinyUF2 build&nbsp;&#8599;</a> (sign in to GitHub, then unzip), or skip it and use the direct install below.</td></tr>
           <tr><td>CircuitPython</td><td><code>adafruit-circuitpython-hwdesigns_crescent_city-en_US-&lt;version&gt;.uf2</code> &mdash; from the <a href="https://circuitpython.org/board/hwdesigns_crescent_city/" target="_blank" rel="noopener">circuitpython.org board page&nbsp;&#8599;</a>. Other languages are listed there too. The <code>.bin</code> version is only needed for the direct install below.</td></tr>
         </table>
         <p class="hint">Support for this board was added in December 2026. If a file isn&rsquo;t listed yet, the newest development builds are in the <a href="https://adafruit-circuit-python.s3.amazonaws.com/index.html?prefix=bin/hwdesigns_crescent_city/en_US/" target="_blank" rel="noopener">CircuitPython build folder&nbsp;&#8599;</a> &mdash; take the newest <code>.uf2</code>.</p>
@@ -146,7 +146,7 @@
         <details class="more" id="bootloader">
           <summary>Getting back to CCITYBOOT later</summary>
           <div class="more-body">
-            <p>Once the UF2 bootloader is installed you don&rsquo;t need the browser tool again. Press <strong>EN</strong> once, and when the RGB LED turns purple, press <strong>EN</strong> again. The <code>CCITYBOOT</code> drive appears and the screen shows the bootloader page.</p>
+            <p>Once the UF2 bootloader is installed you don&rsquo;t need the browser tool again. Press <strong>EN</strong> once, and while the RGB LED is purple, press <strong>BOOT</strong>. The <code>CCITYBOOT</code> drive appears and the screen shows the bootloader page.</p>
           </div>
         </details>
 
@@ -216,7 +216,7 @@ while True:
           </details>
           <details>
             <summary>CIRCUITPY disappeared or the board is stuck</summary>
-            <p>Enter the bootloader (press EN, then EN again while the LED is purple) and drag the CircuitPython <code>.uf2</code> across again. If that doesn&rsquo;t work, start again from step&nbsp;1.</p>
+            <p>Enter the bootloader (press EN, then BOOT while the LED is purple) and drag the CircuitPython <code>.uf2</code> across again. If that doesn&rsquo;t work, start again from step&nbsp;1.</p>
           </details>
           <details>
             <summary>How do I get the Weather Clock back?</summary>
